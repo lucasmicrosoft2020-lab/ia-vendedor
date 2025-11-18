@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  agentia-backend:
+    build: ./backend
+    ports:
+      - '3000:3000'
+    environment:
+      - OPENAI_KEY=${OPENAI_KEY}
+      - INTERNAL_URL=${INTERNAL_URL}
